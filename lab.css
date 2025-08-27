@@ -1,0 +1,114 @@
+ body {
+     margin: 20px;
+     padding: 0;
+     background-color: aquamarine;
+     background-image: url('x.jpg');
+      /* background-repeat: no-repeat; */
+     background-attachment:fixed ;
+     background-position:center top;
+ }
+
+ .box1 {
+     display: flex;
+
+ }
+
+ .box2 {
+     margin-left: 45vw;
+     margin-top: 2px;
+ }
+
+ .mar {
+     font-size: 30px;
+     height: 100%;
+     width: 100%;
+     white-space: normal;
+     word-wrap: break-word;
+ }
+
+ ul,
+ li {
+     list-style: none;
+     display: inline;
+     font-size: 20px;
+     color: blueviolet;
+ }
+
+ .box3 {
+     margin-top: 10px;
+     margin-bottom: 20px;
+     margin-left: 50vw;
+     align-content: end;
+ }
+
+ h1 {
+     color: rgb(8, 15, 232);
+     font-size: 40px;
+ }
+
+ a:visited {
+     background-color: red;
+     color: purple;
+ }
+
+ li {
+     margin: 10px;
+     font-size: 30px;
+ }
+
+ .image2 {
+     height: 40vh;
+     width: 70vw;
+     border-radius: 40px;
+     margin: 0px;
+     border: 2px solid mediumpurple;
+ }
+
+ .image1 {
+     border: 2px solid black;
+ }
+
+ .box4 {
+     display: flex;
+ }
+
+ dt,
+ dd {
+     font-size: 20px;
+     color: blueviolet;
+ }
+
+
+ .image4,
+ .image5,
+ .image6 {
+     margin-left: 30px;
+ }
+
+ .box6 {
+     width: 50vw;
+     display: flex;
+ }
+
+ .box5 {
+     margin: 10px;
+     border-radius: 40px;
+     background-color: darkgrey(174, 196, 151);
+     border: 2px solid mediumslateblue;
+     color: rgb(243, 8, 86);
+     height: 40vh;
+     overflow: hidden;
+    
+
+ }
+
+ marquee {
+     height: 100%;
+     width: 100%;
+     white-space: normal;
+     word-wrap: break-word;
+ }
+
+ .box6 {
+     justify-content: space-between;
+ }
